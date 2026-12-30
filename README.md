@@ -1,88 +1,72 @@
 # Python Practice 🐍
 
-A beginner-friendly workspace for learning Python through small examples, exercises, and mini-projects.
-
-This repository is designed to grow with you: understand a concept, run the example, solve the exercise yourself, then build something with it.
+A structured, beginner-friendly Python course with lesson notes, runnable examples, exercises, and mini-projects. This repository is designed to grow from first steps to practical intermediate Python.
 
 ## Start here
-
 1. Install Python 3 from [python.org](https://www.python.org/downloads/).
-2. Check your installation:
-   ```bash
-   python --version
-   ```
-   On some Windows systems, use `py --version`.
-3. Clone this repository:
+2. Clone the repository:
    ```bash
    git clone https://github.com/sujithdesireddy/python-practice.git
    cd python-practice
    ```
-4. Run your first example:
+3. Run the first program:
    ```bash
    python lessons/01_getting_started/hello.py
    ```
+   On some Windows systems, use `py` instead of `python`.
 
-No external packages are required for the current examples. Python's standard library is enough.
+No third-party packages are needed for the beginner lessons.
 
-## Folder guide
+## Course roadmap
 
-```text
-python-practice/
-├── lessons/             # Small examples arranged by topic
-│   ├── 01_getting_started/
-│   ├── 02_variables_types/
-│   ├── 03_operators/
-│   ├── 04_conditionals/
-│   ├── 05_loops/
-│   ├── 06_data_structures/
-│   ├── 07_functions/
-│   ├── 08_strings/
-│   ├── 09_files_errors/
-│   └── 10_oop/
-├── exercises/           # Problems to solve without looking at solutions
-├── mini_projects/       # Small complete projects
-├── notes/               # Personal revision notes and learning log
-├── .gitignore
-└── README.md
-```
-
-## Learning path
-
-| Order | Topic | What you will learn |
+| # | Topic | Main concepts |
 |---|---|---|
-| 1 | Getting started | print, input, comments |
-| 2 | Variables and types | storing values, strings, numbers, type conversion |
-| 3 | Operators | arithmetic, comparison, logical operators |
-| 4 | Conditionals | if, elif, else |
-| 5 | Loops | for, while, break, continue |
-| 6 | Data structures | lists, tuples, sets, dictionaries |
-| 7 | Functions | parameters, return values, scope |
-| 8 | Strings | indexing, slicing, useful string methods |
-| 9 | Files and errors | reading/writing files, exceptions |
+| 01 | Getting started | print, input, comments |
+| 02 | Variables and types | strings, numbers, booleans, conversion |
+| 03 | Operators | arithmetic, comparison, logic |
+| 04 | Conditionals | if, elif, else |
+| 05 | Loops | for, while, break, continue |
+| 06 | Data structures | lists, tuples, sets, dictionaries |
+| 07 | Functions | parameters, return, scope |
+| 08 | Strings | indexing, slicing, methods |
+| 09 | Files and errors | file handling, exceptions |
 | 10 | OOP | classes, objects, methods |
+| 11 | Modules and packages | imports, standard library |
+| 12 | Comprehensions | list/dict/set comprehensions, generators |
+| 13 | JSON and APIs | structured data, HTTP basics |
+| 14 | Debugging and testing | tracebacks, assertions, unittest |
+| 15 | SQLite | tables, CRUD, parameterised queries |
+| 16 | pip and environments | venv, dependencies, requirements |
+| 17 | DSA foundations | problem solving, Big-O, searching |
 
-## How to use each lesson
+Every lesson folder contains a guide. The earlier lessons also include runnable Python examples.
 
-- Read the comments and predict what the program will do.
-- Run the file yourself.
-- Change one thing and run it again.
-- Complete the related exercise without copying the example.
-- Write down what confused you in `notes/LEARNING_LOG.md`.
+## Repository layout
+- `lessons/` — lesson guides and runnable examples.
+- `exercises/` — practice problems grouped by topic.
+- `mini_projects/` — small applications to build and extend.
+- `notes/LEARNING_LOG.md` — record actual study sessions and questions.
+
+## How to study
+1. Read the lesson guide.
+2. Predict what the example will do.
+3. Run it and experiment with changes.
+4. Solve the exercises independently.
+5. Build the related mini-project.
+6. Record what you genuinely completed in the learning log.
 
 ## Mini-projects
+- Calculator
+- Number guessing game
+- Multiple-choice quiz
+- Unit converter
+- More project ideas are listed in `mini_projects/README.md`.
 
-Start with the projects in `mini_projects/`. Each project should have a clear purpose, readable code, and simple instructions.
+## Good practices
+- Use meaningful names and small functions.
+- Test normal, boundary, and invalid inputs.
+- Keep secrets, API keys, passwords, and private data out of Git.
+- Commit progress with clear messages.
+- Do not mark a topic complete until you have practised it.
 
-## Good habits
-
-- Use meaningful variable and function names.
-- Keep one main concept per practice file.
-- Add comments when they explain *why*, not when they repeat the code.
-- Test normal inputs and unusual inputs.
-- Commit your progress regularly with clear messages.
-
-## Important
-
-This is a learning repository, not a package or production application. Keep experiments small and explain what you learn. Do not upload passwords, API keys, personal data, or private files.
-
-Happy coding — one concept at a time!
+This is a learning repository: its roadmap describes what is available to study, not a claim that every topic has already been mastered.
